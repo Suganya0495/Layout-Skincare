@@ -1,0 +1,149 @@
+ body {
+font-family: 'Crimson Pro', serif;      background-color: #fff;
+    }
+
+    /* Navbar styling */
+    .navbar {
+      background-color: #ffeaf2;
+      padding: 0.5rem 1rem;
+    }
+
+    .navbar-brand img {
+      height: 60px;
+      width: auto;
+    }
+
+    /* Search bar */
+    .search-box {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      max-width: 500px;
+      background-color: #ff5fa2;
+      border-radius: 30px;
+      overflow: hidden;
+    }
+
+    .search-box input {
+      border: none;
+      outline: none;
+      flex: 1;
+      padding: 10px 15px;
+      border-radius: 30px 0 0 30px;
+    }
+
+    .search-box button {
+      background-color: #ff5fa2;
+      border: none;
+      color: #fff;
+      padding: 10px 15px;
+      border-radius: 0 30px 30px 0;
+    }
+
+    /* Nav links */
+    .navbar-nav .nav-link {
+      color: #000;
+      font-weight: 500;
+      margin: 0 10px;
+    }
+
+    .navbar-nav .nav-link.active {
+      color: #ff5fa2;
+      font-weight: 600;
+    }
+
+    /* Icons */
+    .icon-group i {
+      font-size: 1.3rem;
+      color: #000;
+      margin-left: 15px;
+      cursor: pointer;
+    }
+
+    .icon-group i:hover {
+      color: #ff5fa2;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 992px) {
+      .search-box {
+        max-width: 100%;
+        margin: 10px 0;
+      }
+    }
+    .hero-section { background-color: #ffd6e8; padding: 60px 0; }
+    .hero-section img { max-width: 50%; border-radius: 10px; }
+    .hero-title span { color: #ff4f9b; font-weight: bold; }
+    .why-box img { width: 120px; height: 120px; object-fit: contain; }
+    .why-box { text-align: center; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+    
+    /* About Section */
+    .about {
+      background-color: #ffe4ef;
+      padding: 40px 0;
+    }
+    .about img {
+      border-radius: 10px;
+    }
+
+    /* Section Titles */
+    .section-title {
+      text-align: center;
+      font-weight: 600;
+      margin-bottom: 40px;
+    }
+
+    /* Product Cards */
+    .product-card {
+      border: none;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+    .product-card img {
+      border-top-left-radius: 15px;
+      border-top-right-radius: 15px;
+      height: 250px;
+      object-fit: cover;
+    }
+    .product-card .card-body {
+      text-align: center;
+    }
+    .product-card .btn {
+      background-color: #ff5fa2;
+      color: white;
+      border-radius: 25px;
+      padding: 6px 20px;
+    }
+
+    /* Offers Section */
+    .offers {
+      background-color: #fff0f5;
+      padding: 60px 0;
+      text-align: center;
+    }
+
+    /* FAQ Section */
+    .faq {
+      padding: 60px 0;
+    }
+
+    .accordion-button:not(.collapsed) {
+      background-color: #ffdef0;
+      color: #000;
+    }
+
+.footer-link {
+    color: #222;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.footer-link:hover {
+    color: #d6407b;
+}
+.bg-gradient {
+    background: linear-gradient(90deg, #e8a9c7 0%, #f6c2d9 100%) !important;
+}

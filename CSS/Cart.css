@@ -1,0 +1,138 @@
+body {
+      font-family: 'Crimson Pro', serif;
+      background-color: #fff;
+    }
+
+    /* Navbar styling */
+    .navbar {
+      background-color: #ffeaf2;
+      padding: 0.5rem 1rem;
+    }
+
+    .navbar-brand img {
+      height: 60px;
+      width: auto;
+    }
+
+    /* Search bar */
+    .search-box {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      max-width: 500px;
+      background-color: #ff5fa2;
+      border-radius: 30px;
+      overflow: hidden;
+    }
+
+    .search-box input {
+      border: none;
+      outline: none;
+      flex: 1;
+      padding: 10px 15px;
+      border-radius: 30px 0 0 30px;
+    }
+
+    .search-box button {
+      background-color: #ff5fa2;
+      border: none;
+      color: #fff;
+      padding: 10px 15px;
+      border-radius: 0 30px 30px 0;
+    }
+
+    /* Nav links */
+    .navbar-nav .nav-link {
+      color: #000;
+      font-weight: 500;
+      margin: 0 10px;
+    }
+
+    .navbar-nav .nav-link.active {
+      color: #ff5fa2;
+      font-weight: 600;
+    }
+
+    /* Icons */
+    .icon-group i {
+      font-size: 1.3rem;
+      color: #000;
+      margin-left: 15px;
+      cursor: pointer;
+    }
+
+    .icon-group i:hover {
+      color: #ff5fa2;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 992px) {
+      .search-box {
+        max-width: 100%;
+        margin: 10px 0;
+      }
+    }
+
+
+.table-header {
+      background-color: #f86190;
+      color: #fff;
+      border-radius: 5px 5px 0 0;
+      font-weight: 600;
+    }
+    .cart-table img {
+      width: 100px;
+      border-radius: 5px;
+    }
+    .quantity-btn {
+      background-color: white;
+      border: 1px solid #aaa;
+      padding: 2px 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .summary-box {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 20px;
+      width: 250px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .summary-box h6 {
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+    .btn-coupon {
+      background-color: #f86190;
+      color: white;
+      border: none;
+      padding: 10px 25px;
+      border-radius: 20px;
+    }
+    .btn-checkout {
+      background-color: black;
+      color: white;
+      border: none;
+      width: 100%;
+      border-radius: 4px;
+      padding: 8px 0;
+    }
+    .clear-cart {
+      color: #f86190;
+      font-size: 13px;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+    
+.footer-link {
+    color: #222;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.footer-link:hover {
+    color: #d6407b;
+}
+.bg-gradient {
+    background: linear-gradient(90deg, #e8a9c7 0%, #f6c2d9 100%) !important;
+}    

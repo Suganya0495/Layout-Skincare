@@ -1,0 +1,192 @@
+body {
+font-family: 'Crimson Pro', serif;      
+background-color: #fff;
+    }
+
+    /* Navbar styling */
+    .navbar {
+      background-color: #ffeaf2;
+      padding: 0.5rem 1rem;
+    }
+
+    .navbar-brand img {
+      height: 60px;
+      width: auto;
+    }
+
+    /* Search bar */
+    .search-box {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      max-width: 500px;
+      background-color: #ff5fa2;
+      border-radius: 30px;
+      overflow: hidden;
+    }
+
+    .search-box input {
+      border: none;
+      outline: none;
+      flex: 1;
+      padding: 10px 15px;
+      border-radius: 30px 0 0 30px;
+    }
+
+    .search-box button {
+      background-color: #ff5fa2;
+      border: none;
+      color: #fff;
+      padding: 10px 15px;
+      border-radius: 0 30px 30px 0;
+    }
+
+    /* Nav links */
+    .navbar-nav .nav-link {
+      color: #000;
+      font-weight: 500;
+      margin: 0 10px;
+    }
+
+    .navbar-nav .nav-link.active {
+      color: #ff5fa2;
+      font-weight: 600;
+    }
+
+    /* Icons */
+    .icon-group i {
+      font-size: 1.3rem;
+      color: #000;
+      margin-left: 15px;
+      cursor: pointer;
+    }
+
+    .icon-group i:hover {
+      color: #ff5fa2;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 992px) {
+      .search-box {
+        max-width: 100%;
+        margin: 10px 0;
+      }
+    }
+
+
+h3 {
+      text-align: center;
+      font-weight: 600;
+      margin-top: 30px;
+      margin-bottom: 20px;
+    }
+
+    .status-box {
+      background-color: #ff4f87;
+      border-radius: 10px;
+      padding: 30px 15px;
+      color: #fff;
+    }
+
+    .progress-step {
+      position: relative;
+      text-align: center;
+      flex: 1;
+    }
+
+    .progress-step .check-icon {
+      background-color: #dfff00;
+      color: #000;
+      border-radius: 50%;
+      width: 24px;
+      height: 24px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      margin-bottom: 8px;
+    }
+
+    .progress-line {
+      height: 4px;
+      background-color: #fff;
+      position: absolute;
+      top: 11px;
+      left: 50%;
+      width: 100%;
+      z-index: 0;
+    }
+
+    .progress-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .progress-container::before {
+      content: "";
+      position: absolute;
+      top: 11px;
+      left: 50px;
+      right: 50px;
+      height: 3px;
+      background-color: #fff;
+      z-index: 0;
+    }
+
+    .progress-step.active .check-icon {
+      background-color: #dfff00;
+    }
+
+    .product-box {
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      background-color: #fff;
+      margin: 40px auto;
+      width: 80%;
+    }
+
+    .product-box img {
+      width: 100%;
+      height: auto;
+      border-right: 1px solid #ddd;
+    }
+
+    .product-details {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .product-name {
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    .date {
+      text-align: center;
+    }
+
+    @media (max-width: 768px) {
+      .product-box {
+        width: 95%;
+      }
+      .product-details {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+
+.footer-link {
+    color: #222;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.footer-link:hover {
+    color: #d6407b;
+}
+.bg-gradient {
+    background: linear-gradient(90deg, #e8a9c7 0%, #f6c2d9 100%) !important;
+}    

@@ -1,0 +1,168 @@
+body {
+font-family: 'Crimson Pro', serif;      background-color: #fff;
+    }
+
+    /* Navbar styling */
+    .navbar {
+      background-color: #ffeaf2;
+      padding: 0.5rem 1rem;
+    }
+
+    .navbar-brand img {
+      height: 60px;
+      width: auto;
+    }
+
+    /* Search bar */
+    .search-box {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      max-width: 500px;
+      background-color: #ff5fa2;
+      border-radius: 30px;
+      overflow: hidden;
+    }
+
+    .search-box input {
+      border: none;
+      outline: none;
+      flex: 1;
+      padding: 10px 15px;
+      border-radius: 30px 0 0 30px;
+    }
+
+    .search-box button {
+      background-color: #ff5fa2;
+      border: none;
+      color: #fff;
+      padding: 10px 15px;
+      border-radius: 0 30px 30px 0;
+    }
+
+    /* Nav links */
+    .navbar-nav .nav-link {
+      color: #000;
+      font-weight: 500;
+      margin: 0 10px;
+    }
+
+    .navbar-nav .nav-link.active {
+      color: #ff5fa2;
+      font-weight: 600;
+    }
+
+    /* Icons */
+    .icon-group i {
+      font-size: 1.3rem;
+      color: #000;
+      margin-left: 15px;
+      cursor: pointer;
+    }
+
+    .icon-group i:hover {
+      color: #ff5fa2;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 992px) {
+      .search-box {
+        max-width: 100%;
+        margin: 10px 0;
+      }
+    }
+
+ .product-box {
+      background-color: #fff;
+      border: 1px solid #ccc;
+      border-radius: 3px;
+      padding: 10px;
+      margin-bottom: 30px;
+    }
+
+    .product-img {
+      width: 90px;
+      height: auto;
+      border-radius: 5px;
+    }
+
+    .product-name {
+      font-weight: 600;
+      margin-top: 15px;
+    }
+
+    .order-summary {
+      background-color: #fff;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 15px 20px;
+      width: 100%;
+      max-width: 280px;
+    }
+
+    .order-summary h6 {
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .order-summary p {
+      font-size: 14px;
+      margin-bottom: 5px;
+    }
+
+    .order-summary hr {
+      margin: 10px 0;
+    }
+
+    .payment-box {
+      background-color: #f86190;
+      color: #fff;
+      border-radius: 8px;
+      padding: 30px;
+      max-width: 400px;
+      width: 100%;
+    }
+
+    .payment-box h5 {
+      text-align: center;
+      color: #fff;
+      margin-bottom: 25px;
+    }
+
+    .payment-box label {
+      font-size: 14px;
+      color: #fff;
+    }
+
+    .payment-box input {
+      border: none;
+      border-radius: 5px;
+      width: 100%;
+      padding: 6px 8px;
+      margin-bottom: 15px;
+    }
+
+    .btn-confirm {
+      background-color: black;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      padding: 6px 20px;
+      width: 100%;
+    }
+
+    .btn-confirm:hover {
+      background-color: #333;
+    }
+
+.footer-link {
+    color: #222;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.footer-link:hover {
+    color: #d6407b;
+}
+.bg-gradient {
+    background: linear-gradient(90deg, #e8a9c7 0%, #f6c2d9 100%) !important;
+}    

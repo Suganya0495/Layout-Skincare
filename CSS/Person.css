@@ -1,0 +1,166 @@
+body {
+font-family: 'Crimson Pro', serif;      background-color: #fff;
+    }
+
+    /* Navbar styling */
+    .navbar {
+      background-color: #ffeaf2;
+      padding: 0.5rem 1rem;
+    }
+
+    .navbar-brand img {
+      height: 60px;
+      width: auto;
+    }
+
+    /* Search bar */
+    .search-box {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      max-width: 500px;
+      background-color: #ff5fa2;
+      border-radius: 30px;
+      overflow: hidden;
+    }
+
+    .search-box input {
+      border: none;
+      outline: none;
+      flex: 1;
+      padding: 10px 15px;
+      border-radius: 30px 0 0 30px;
+    }
+
+    .search-box button {
+      background-color: #ff5fa2;
+      border: none;
+      color: #fff;
+      padding: 10px 15px;
+      border-radius: 0 30px 30px 0;
+    }
+
+    /* Nav links */
+    .navbar-nav .nav-link {
+      color: #000;
+      font-weight: 500;
+      margin: 0 10px;
+    }
+
+    .navbar-nav .nav-link.active {
+      color: #ff5fa2;
+      font-weight: 600;
+    }
+
+    /* Icons */
+    .icon-group i {
+      font-size: 1.3rem;
+      color: #000;
+      margin-left: 15px;
+      cursor: pointer;
+    }
+
+    .icon-group i:hover {
+      color: #ff5fa2;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 992px) {
+      .search-box {
+        max-width: 100%;
+        margin: 10px 0;
+      }
+    }
+
+h3 {
+      text-align: center;
+      font-weight: 600;
+      margin-top: 30px;
+      margin-bottom: 30px;
+    }
+
+    .sidebar {
+      background: transparent;
+    }
+
+    .sidebar button {
+      width: 100%;
+      padding: 12px 0;
+      border: none;
+      font-weight: 500;
+      margin-bottom: 15px;
+      border-radius: 10px;
+      box-shadow: 2px 2px 5px rgba(0,0,0,0.15);
+      transition: all 0.3s;
+      color: white;
+    }
+
+    .sidebar .active {
+      background-color: #000;
+      color: white;
+    }
+
+    .sidebar .pink-btn {
+      background-color: #ff4f87;
+    }
+
+    .sidebar .pink-btn:hover {
+      background-color: #ff2e72;
+    }
+
+    .form-section {
+      background-color: transparent;
+    }
+
+    .form-control {
+      border-radius: 8px;
+      border: 1px solid #aaa;
+      box-shadow: none;
+    }
+
+    .update-btn {
+      background-color: #ff4f87;
+      border: none;
+      color: white;
+      border-radius: 12px;
+      padding: 10px 30px;
+      font-weight: 500;
+      display: block;
+      margin: 20px auto 0;
+    }
+
+    .update-btn:hover {
+      background-color: #ff2e72;
+    }
+
+    .profile-pic {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      object-fit: cover;
+      float: right;
+      margin-top: -10px;
+    }
+
+    @media (max-width: 768px) {
+      .sidebar {
+        margin-bottom: 20px;
+      }
+      .profile-pic {
+        display: block;
+        float: none;
+        margin: 10px auto;
+      }
+    }    
+
+.footer-link {
+    color: #222;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.footer-link:hover {
+    color: #d6407b;
+}
+.bg-gradient {
+    background: linear-gradient(90deg, #e8a9c7 0%, #f6c2d9 100%) !important;
+}    

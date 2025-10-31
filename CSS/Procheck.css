@@ -1,0 +1,157 @@
+body {
+font-family: 'Crimson Pro', serif;      background-color: #fff;
+    }
+
+    /* Navbar styling */
+    .navbar {
+      background-color: #ffeaf2;
+      padding: 0.5rem 1rem;
+    }
+
+    .navbar-brand img {
+      height: 60px;
+      width: auto;
+    }
+
+    /* Search bar */
+    .search-box {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      max-width: 500px;
+      background-color: #ff5fa2;
+      border-radius: 30px;
+      overflow: hidden;
+    }
+
+    .search-box input {
+      border: none;
+      outline: none;
+      flex: 1;
+      padding: 10px 15px;
+      border-radius: 30px 0 0 30px;
+    }
+
+    .search-box button {
+      background-color: #ff5fa2;
+      border: none;
+      color: #fff;
+      padding: 10px 15px;
+      border-radius: 0 30px 30px 0;
+    }
+
+    /* Nav links */
+    .navbar-nav .nav-link {
+      color: #000;
+      font-weight: 500;
+      margin: 0 10px;
+    }
+
+    .navbar-nav .nav-link.active {
+      color: #ff5fa2;
+      font-weight: 600;
+    }
+
+    /* Icons */
+    .icon-group i {
+      font-size: 1.3rem;
+      color: #000;
+      margin-left: 15px;
+      cursor: pointer;
+    }
+
+    .icon-group i:hover {
+      color: #ff5fa2;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 992px) {
+      .search-box {
+        max-width: 100%;
+        margin: 10px 0;
+      }
+    }
+
+.billing-box {
+      background-color: #f86190;
+      color: #fff;
+      padding: 30px;
+      border-radius: 20px;
+    }
+
+    .billing-box label {
+      font-weight: 500;
+      color: #fff;
+    }
+
+    .billing-box input {
+      border: none;
+      border-radius: 5px;
+    }
+
+    .billing-box input:focus {
+      box-shadow: 0 0 0 2px #fff;
+    }
+
+    .order-summary {
+      background-color: #fff;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 20px;
+      width: 100%;
+      max-width: 270px;
+    }
+
+    .order-summary h6 {
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .order-summary p {
+      font-size: 14px;
+      margin-bottom: 5px;
+    }
+
+    .order-summary hr {
+      margin: 10px 0;
+    }
+
+    .btn-pay {
+      background-color: black;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      width: 100%;
+      padding: 6px 0;
+      font-size: 14px;
+    }
+
+    .address-btns {
+      margin-top: 15px;
+    }
+
+    .address-btns .btn {
+      border-radius: 25px;
+      border: 1px solid #fff;
+      color: #000;
+      background-color: #fff;
+      padding: 6px 20px;
+      font-size: 14px;
+      margin-right: 10px;
+    }
+
+    .address-btns .btn:hover {
+      background-color: #ffe3ed;
+    }
+    
+.footer-link {
+    color: #222;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.footer-link:hover {
+    color: #d6407b;
+}
+.bg-gradient {
+    background: linear-gradient(90deg, #e8a9c7 0%, #f6c2d9 100%) !important;
+}    
